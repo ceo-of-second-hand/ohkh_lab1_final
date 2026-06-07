@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+benchmark_results.png
+.venv/
+venv/
+.idea/
+.vscode/
